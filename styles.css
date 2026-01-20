@@ -1,0 +1,43 @@
+body{
+color:black;
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+font-size: 16px;
+}
+.navbar{
+    height:60px;
+    margin:0;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(245, 245, 33);
+    padding:0 20px;
+}
+.nav-links{
+    list-style:none;
+    display:flex;
+    margin: 0;
+    padding: 0;
+}
+.nav-links a{
+    text-decoration:none;
+    color:black;
+    margin-left: 20px;
+}
+.nav-links a:hover{
+    color:blue;
+}
+.container{
+    padding:20px;
+    text-align: center;
+}
+.footer{
+    color:black;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(246, 250, 31);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
